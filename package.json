@@ -1,0 +1,21 @@
+{
+  "name": "express-auth-project",
+  "version": "1.0.0",
+  "description": "Laboratory work with Express, Cookies and JWT",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pug": "^3.0.3"
+  }
+}
